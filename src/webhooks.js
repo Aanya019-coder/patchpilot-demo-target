@@ -6,11 +6,11 @@ export function handleWebhook(event) {
   switch (event.type) {
     case 'invoice.payment_succeeded': {
       const invoice = event.data.object;
-      console.log(`Invoice ${invoice.id} paid on ${new Date(invoice.date * 1000).toISOString()}`);
+      console.log(`Invoice ${invoice.id} paid on ${new Date(invoice.created * 1000).toISOString()}`);
       return {
         invoiceId: invoice.id,
         amount: invoice.amount_due,
-        paidAt: invoice.date,
+        paidAt: invoice.created,
         status: invoice.status,
       };
     }
