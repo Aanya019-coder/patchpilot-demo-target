@@ -13,7 +13,7 @@ describe('customers', () => {
             id: 'cus_test789',
             email: params.email,
             name: params.name,
-            account_balance: params.account_balance,
+            balance: params.balance,
           };
         },
       },
@@ -21,7 +21,7 @@ describe('customers', () => {
 
     const result = await createCustomer('test@example.com', 'Test User', 5000, mockStripe);
 
-    assert.equal(capturedParams.account_balance, 5000);
+    assert.equal(capturedParams.balance, 5000);
     assert.equal(result.id, 'cus_test789');
     assert.equal(result.email, 'test@example.com');
     assert.equal(result.balance, 5000);

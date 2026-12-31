@@ -9,13 +9,13 @@ export async function createCustomer(email, name, accountBalance, client = strip
   const customer = await client.customers.create({
     email,
     name,
-    account_balance: accountBalance,
+    balance: accountBalance,
   });
 
   return {
     id: customer.id,
     email: customer.email,
-    balance: customer.account_balance,
+    balance: customer.balance,
   };
 }
 
