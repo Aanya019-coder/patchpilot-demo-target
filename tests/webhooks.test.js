@@ -10,7 +10,7 @@ describe('webhooks', () => {
         object: {
           id: 'in_test001',
           amount_due: 3000,
-          date: 1700000000,
+          created: 1700000000,
           status: 'paid',
         },
       },
