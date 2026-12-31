@@ -1,0 +1,12 @@
+{
+  "name": "stripe-demo-app",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "STRIPE_SECRET_KEY=sk_test_demo node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "stripe": "^17.0.0"
+  }
+}
